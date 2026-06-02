@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="./Image/logo_solo_color.svg">
+    <link rel="stylesheet" href="./Style_about_us/header.css">
+    <link rel="stylesheet" href="./Style_index/triangulos.css">
+    <link rel="stylesheet" href="./contact/form.css">
+    <link rel="stylesheet" href="./Style_comercializacion/comercializacion_section_one.css">
+
+    <link rel="stylesheet" href="./Style_comercializacion/comercializacion_section_two.css">
+
+    <link rel="stylesheet" href="Style_index/footer.css">
+    <title>Systel</title>
+</head>
+<body>
+    <header>
+        <a href="index.html"><img src="./Image/log_systel.svg" alt=""></a>
+        <nav>
+            <ul class="nav-list">
+                <li><a href="index.html">INICIO</a></li>
+                <li><a href="about_us.html">NOSOTROS</a></li>
+                <li><a href="index.html#section-two">SERVICIOS</a></li>
+                <li><a href="contact.html">CONTACTO</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+            <section class="dc_section_one networking_section_one">
+                    
+                    <picture class="container_triangulos">
+                        <source media="(max-width: 599.5px)" srcset="./Image/rectangulo_coloroscuro.svg">
+                        <img class="triangulo_azul" src="./Image/triangulo_azul.svg" alt="">
+                    </picture>
+                    <img class="triangulo_gris" src="./Image/triangulo_gris.svg" alt="">
+                    <div class="container-titulo">
+                        <p class="palabra-one">COMERCIALIZACIÓN</p>
+                        <p class="palabra-two">INFORMÁTICA</p>
+                    </div>
+                    
+                <div class="formulario">
+                    <nav class="container_nav">
+                        <h3>INGRESA TUS DATOS Y<br>UN REPRESENTANTE SE<br>COMUNICARÁ CONTIGO</h3>
+                        <form id="formularioContacto">
+                            <label for="Nombre" class="label_form">
+                                <span>Nombre</span>
+                                <input type="text" placeholder="Ejm: Luis" autocomplete="name" name="nombre" id="nombre">
+                            </label>
+                            <label for="Apellido" class="label_form">
+                                <span>Apellido</span>
+                                <input type="text" placeholder="Ejm: Bances" autocomplete="on" name="apellido" id="apellido">
+                            </label>
+                            <label for="Servicio_interes" class="label_form">
+                                <span>Servicio de interes</span>
+                                <select name="servicio" id="servicio">
+                                    <option id="selecciona">Selecciona opción</option>
+                                    <option>Instalación de Internet</option>
+                                    <option>Video Vigilancia</option>
+                                    <option>Data Center</option>
+                                    <option>Networking</option>
+                                    <option>Fibra Optica</option>
+                                    <option>RadioEnlaces</option>
+                                    <option>Comercialización Informática</option>
+                                </select>
+                            </label>
+                            <label for="Email" class="label_form">
+                                <span>Correo</span>
+                                <input type="email" placeholder="Ejm: luisbances@gmail.com" autocomplete="email" name="email" id="email">
+                            </label>
+                            <label for="Celular" class="label_form">
+                                <span>Celular</span>
+                                <input type="text" placeholder="Ejm: 987654321" autocomplete="mobile" name="celular" id="celular">
+                            </label>
+                            <button id="boton-enviar" class="btn-enviar" value="enviar">Enviar</button>
+                        </form>
+                        
+                    </nav>
+                </div>
+            </section>
+            <section class="dc_section_two">
+                <nav class="subtitulo">
+                    <img src="./Image/logo_solo_color.svg" alt="">
+                    <p>SERVICIOS DE <span>OUTSOURCING:</span></p>
+                </nav>
+                <picture>
+                    <source media="(min-width: 1024px)" srcset="./Image/outsourcing-grande.png">
+                    <source media="(min-width: 300px)" srcset="./Image/outsourcing-mediano.png">
+                    <img class="outsourcing" src="./Image/outsourcing-pequeño.png" alt="">
+                </picture>
+            </section>
+        
+    </main>
+    <footer>
+        <div class="footer--partition-one">
+            <img src="./Image/logo_systel_footer.svg" alt="Logo de Systel">
+            <span class="icons-redes-social">
+                <a href="https://www.facebook.com/SystemTelecom" target="_blank"><input class="icon" type="image" src="./Icons/icon-facebook.svg"></a>
+                <a href="https://www.instagram.com/systel.syt/" target="_blank"><input class="icon" type="image" src="./Icons/icon-instagram.svg"></a>
+                <a href=""><input class="icon" type="image" src="./Icons/icon-twitter.svg"></a>
+                <a href="https://wa.me/message/SR55RLHTUUNAI1" target="_blank"><input class="icon" type="image" src="./Icons/icon-WhatsApp.svg"></a>
+                <a href="https://www.linkedin.com/company/jwjsystel-sac/" target="_blank"><input class="icon" type="image" src="./Icons/icon-linkend.svg"></a>
+            </span>
+            <!-- iconos -->
+        </div>
+        <div class="footer--partition-two">
+            <p>Contáctanos</p>
+            <hr>
+            <ul>
+                <span class="icons-contact">
+                <li><input type="image" src="./Icons/icon_phone.svg"> <a href="https://wa.me/message/SR55RLHTUUNAI1" target="_blank">+51947443901</a></li>
+                <li><input type="image" src="./Icons/icon_email.svg"> <a>informes@systel.pe</a></li>
+                <li><input type="image" src="./Icons/icon-direc.svg"> <a>Toparpa 146 Chiclayo-Perú</a></li>
+                </span>
+            </ul>
+        </div>
+        <div class="footer--partition-three">
+            <p>Acceso rápido</p>
+            <hr>
+            <ul>
+                <li><a href="about_us.html">Nosotros</a></li>
+                <li><a href="index.html#section-two">Servicios</a></li>
+                <li><a href="contact.html">Contacto</a></li>
+            </ul>
+        </div>
+    </footer>
+    <script src="./js/enviar-correo.js"></script>
+</body>
+</html>

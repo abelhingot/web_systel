@@ -1,0 +1,234 @@
+.dc_section_three {
+    padding: 7vw 7vw 13vw 7vw;
+}
+.dc_section_three .subtitulo {
+    padding-bottom: 10px;
+    padding-top: 10px;
+}
+.container_integrado .titulo {
+    font-weight: bold;
+    padding-top: 20px;
+    font-size: 2.5vw;
+}
+.container_integrado p {
+    padding-top: 10px;
+    font-size: 2.2vw;
+}
+.fila {
+    padding-top: 8vw;
+    justify-content: space-around;
+}
+.rombo_grande {
+    width: 5vw;
+}
+.rombo_peque {
+    width: 3vw;
+}
+.position_one {
+    position: absolute;
+    left: 5%;
+    bottom: 40%;
+}
+.position_two {
+    position: absolute;
+    right: 5%;
+    bottom: 40%;
+}
+.position_three {
+    position: absolute;
+    left: 7%;
+    top: 15%;
+}
+.position_four {
+    position: absolute;
+    right: 7%;
+    top: 15%;
+}
+.position_five {
+    position: absolute;
+    left: 7%;
+    bottom: 5%;
+}
+.position_six {
+    position: absolute;
+    right: 7%;
+    bottom: 5%;
+}
+@media (min-width: 600px) {
+    .dc_section_three {
+        padding: 7vw 7vw 12vw 7vw;
+    }
+    .container_integrado .titulo {
+        padding-top: 20px;
+        font-size: 2.3vw;
+    }
+    .container_integrado p {
+        padding-top: 10px;
+        font-size: 1.8vw;
+    }
+    .position_one {
+        position: absolute;
+        left: 5%;
+        bottom: 45%;
+    }
+    .position_two {
+        position: absolute;
+        right: 5%;
+        bottom: 45%;
+    }
+    .position_three {
+        position: absolute;
+        left: 7%;
+        top: 18%;
+    }
+    .position_four {
+        position: absolute;
+        right: 7%;
+        top: 18%;
+    }
+    .position_five {
+        position: absolute;
+        left: 7%;
+        bottom: 6%;
+    }
+    .position_six {
+        position: absolute;
+        right: 7%;
+        bottom: 6%;
+    }
+}
+@media (min-width: 800px) {
+    .dc_section_three {
+        padding: 7vw 7vw 12vw 7vw;
+    }
+    .container_integrado .titulo {
+        padding-top: 20px;
+        font-size: 2.1vw;
+    }
+    .container_integrado p {
+        padding-top: 10px;
+        font-size: 1.6vw;
+    }
+    .position_one {
+        position: absolute;
+        left: 5%;
+        bottom:40%;
+    }
+    .position_two {
+        position: absolute;
+        right: 5%;
+        bottom: 40%;
+    }
+    .position_three {
+        position: absolute;
+        left: 7%;
+        top: 18%;
+    }
+    .position_four {
+        position: absolute;
+        right: 7%;
+        top: 18%;
+    }
+    .position_five {
+        position: absolute;
+        left: 7%;
+        bottom: 6%;
+    }
+    .position_six {
+        position: absolute;
+        right: 7%;
+        bottom: 6%;
+    }
+}
+@media (min-width: 1024px) {
+    .dc_section_three {
+        padding: 7vw 9vw 13vw 9vw;
+    }
+    .container_integrado .titulo {
+        padding-top: 20px;
+        font-size: 1.8vw;
+    }
+    .container_integrado p {
+        padding-top: 10px;
+        font-size: 1.4vw;
+    }
+    .position_one {
+        position: absolute;
+        left: 5%;
+        bottom:40%;
+    }
+    .position_two {
+        position: absolute;
+        right: 5%;
+        bottom: 40%;
+    }
+    .position_three {
+        position: absolute;
+        left: 7%;
+        top: 18%;
+    }
+    .position_four {
+        position: absolute;
+        right: 7%;
+        top: 18%;
+    }
+    .position_five {
+        position: absolute;
+        left: 7%;
+        bottom: 6%;
+    }
+    .position_six {
+        position: absolute;
+        right: 7%;
+        bottom: 6%;
+    }
+}
+@media (min-width: 1280px) {
+    .dc_section_three {
+        padding: 7vw 7vw 10vw 7vw;
+    }
+    .container_integrado .titulo {
+        padding-top: 20px;
+        font-size: 1.6vw;
+    }
+    .container_integrado p {
+        padding-top: 10px;
+        font-size: 1.2vw;
+    }
+    .rombo_grande {
+        width: 3.5vw;
+    }
+    .rombo_peque {
+        width: 2vw;
+    }
+    .position_one {
+        position: absolute;
+        left: 5%;
+        bottom:40%;
+    }
+    .position_two {
+        position: absolute;
+        right: 5%;
+        bottom: 40%;
+    }
+    .position_three {
+        position: absolute;
+        left: 7%;
+        top: 18%;
+    }
+    .position_four {
+        position: absolute;
+        right: 7%;
+        top: 18%;
+    }
+    .position_five {
+        position: absolute;
+        left: 7%;
+        bottom: 6%;
+    }
+    .position_six {
+        position: absolute;
+        right: 7%;
+        bottom: 6%;
+    }
+}

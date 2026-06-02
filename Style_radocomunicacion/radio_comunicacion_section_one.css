@@ -1,0 +1,118 @@
+
+.dc_section_one  {
+    width: 100%;
+    height: auto;
+    background-image: url(../Image/portada_radioenlace.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    
+}
+.container-titulo
+{
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    height: auto;
+    padding: 2% 12% 0 10%;
+    position: absolute;
+}
+
+.palabra-one {
+    color: var(--lightblue-color);
+    font-size: 6vw;
+    font-weight: 600;
+    padding-top: 5%;
+    padding-bottom: 3%;
+    
+}
+
+.palabra-two {
+    color: var(--white-color);
+    font-size: 9vw;
+    font-weight: 800;
+    line-height: 110%;
+    text-align: left;
+} 
+
+@media (min-width: 600px) {
+    .dc_section_one{
+        padding: 0 7% 0 0;
+    }
+    .container-titulo {
+        width: 50%;
+        padding: 3% 0 0 5%;
+    }
+    .palabra-one {
+        font-size: 3.5vw;
+        font-weight: 500;
+        padding-top: 2%;
+        padding-bottom: 1%;
+        
+    }
+    
+    .palabra-two {
+        color: var(--white-color);
+        font-size: 4.4vw;
+        font-weight: 800;
+        line-height: 100%;
+        
+    } 
+    
+}
+@media (min-width: 800px) {
+    .dc_section_one{
+        padding: 0 5% 0 0;
+    }
+    .container-titulo {
+        width: 40%;
+        padding: 3% 0 0 4%;
+    }
+    .palabra-one {
+        font-size: 2.5vw;
+    }
+    .palabra-two{
+        font-size: 3.3vw;
+    }
+}
+@media (min-width: 1024px) {
+    .dc_section_one {
+        padding: 0 60px 0 0;
+    }
+    .container-titulo {
+        width: 33%;
+        padding: 3% 0 0 5%;
+    }
+    .palabra-one {
+        font-size: 2.5vw;
+        padding-top: 3%;
+        padding-bottom: 1%;
+    }
+    .palabra-two{
+        font-size: 3vw;
+        line-height: 110%;
+    }
+    
+}
+@media (min-width: 1280px) {
+    .dc_section_one {
+        padding: 0 80px 0 0;
+    }
+    .container-titulo {
+        width: 33%;
+        padding: 3% 0 0 4%;
+    }
+    .palabra-one {
+        font-size: 2.3vw;
+        padding-top: 1%;
+        padding-bottom: 1%;
+    }
+    .palabra-two{
+        font-size: 2.8vw;
+        line-height: 90%;
+    }
+    
+}

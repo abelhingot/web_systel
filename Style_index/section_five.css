@@ -1,0 +1,120 @@
+.main--section-five {
+    width: 100%;
+    height: auto;
+    padding: 30px 10px;
+    background-color: var(--lightblue-color);
+}
+
+.main--section-five h2 {
+    text-align: center;
+    color: var(--primary-color);
+    font-size: 2rem;
+    margin: 20px 0 30px 0;
+}
+
+.logos--part {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0 20px 0;
+    
+}
+.logos--part .logo {
+    width: 25vw;
+    height: 15vw;
+    padding: 5px 10px 5px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--white-color);
+    margin: 8px;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+.logo img {
+    margin: 0;
+}
+.logo_acp {
+    width: 20vw;
+}
+.logo_dermanor {
+    width: 22vw;
+}
+.logo_frigoinca {
+    width: 22vw;
+}
+.logo_clasem {
+    width: 20vw;
+}
+.logo_cobra {
+    width: 22vw;
+}
+.logo_perhusa {
+    width: 22vw;
+}
+@media (min-width: 600px) {
+    .main--section-five h2 {
+        font-size: 3.5rem;
+        padding: 0 10px 10px 10px;
+    }
+
+}
+
+@media (min-width: 800px) {
+    .main--section-five h2 {
+        font-size: 4rem;
+        padding: 0 20px 30px 20px;
+    }
+    /* .logos--part .logo {
+        width: 25vw;
+        height: 15vw;
+    }
+    .logo_acp {
+        width: 20vw;
+    }
+    .logo_dermanor {
+        width: 22vw;
+    }
+    .logo_frigoinca {
+        width: 22vw;
+    }
+    .logo_clasem {
+        width: 20vw;
+    }
+    .logo_cobra {
+        width: 22vw;
+    }
+    .logo_perhusa {
+        width: 22vw;
+    } */
+}
+@media (min-width: 1024px) {
+    .main--section-five h2 {
+        font-size: 4.5rem;
+        padding: 0 20px 30px 20px;
+    }
+    .logos--part .logo {
+        width: 22vw;
+        height: 13vw;
+    }
+    .logo_acp {
+        width: 15vw;
+    }
+    .logo_dermanor {
+        width: 17vw;
+    }
+    .logo_frigoinca {
+        width: 17vw;
+    }
+    .logo_clasem {
+        width: 15vw;
+    }
+    .logo_cobra {
+        width: 17vw;
+    }
+    .logo_perhusa {
+        width: 17vw;
+    }
+}

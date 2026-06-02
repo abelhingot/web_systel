@@ -1,0 +1,58 @@
+
+.icon-servicios img {
+    width: 15vw;
+}
+#antenaredonda {
+    width: 12vw;
+}
+#antena {
+    width: 9vw;
+}
+
+@media (min-width: 600px) {
+    
+    .icon-servicios img {
+        width: 11vw;
+    }
+    #antenaredonda {
+        width: 9vw;
+    }
+    #antena {
+        width: 7vw;
+    }
+    
+}
+@media (min-width: 800px) {
+
+    .icon-servicios img {
+        width: 9.5vw;
+    }
+    #antenaredonda {
+        width: 7vw;
+    }
+    #antena {
+        width: 5.5vw;
+    }
+}
+@media (min-width: 1024px) {
+    .icon-servicios img {
+        width: 9vw;
+    }
+    #antenaredonda {
+        width: 7vw;
+    }
+    #antena {
+        width: 5.5vw;
+    }
+}
+@media (min-width: 1280px) {
+    .icon-servicios img {
+        width: 7vw;
+    }
+    #antenaredonda {
+        width: 6vw;
+    }
+    #antena {
+        width: 4.5vw;
+    }
+}

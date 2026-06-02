@@ -1,0 +1,263 @@
+
+.main--section-two {
+    width: 100%;
+    height: auto;
+    background-color: var(--white-color);
+    padding-bottom: 30px;
+    
+}
+
+.container-h2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.main--section-two h2 {
+    padding-top: 30px;
+    font-size: 2.2rem;
+    text-align: center;
+    color: var(--secondary-color);
+}
+#h2-secundary {
+    padding-left: 8px;
+    color: var(--primary-color);
+}
+.main--section-two .text-superior {
+    text-align: center;
+    padding: 25px 25px 10px 25px;
+    font-size: 1.4rem;
+    color: var(--gray-color);
+}
+
+.container-icons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: flex-start;
+    align-content: space-between;
+    padding: 0 20px;
+    width: 100%;
+    height: auto;
+    
+    
+}
+.container-icons a {
+    text-decoration: none;
+}
+.container-icons .icon-servicio {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: nowrap;
+    width: 40vw;
+    padding: 15px 0;
+}
+.icon-servicio p {
+    text-align: center;
+}
+.container-icons a img { 
+    width: 15vw;
+    margin-bottom: 10px;
+}
+
+.container-icons a img:active, .container-icons a img:hover {
+    transform: scale(0.9,0.9);
+}
+.container-icons  p {
+    font-size: 1.2rem;
+    text-align: center;
+    color: var(--secondary-color);
+}
+
+.main--section-two .text-inferior {
+    text-align: center;
+    padding: 40px 20px 20px 20px;
+    color: var(--gray-color);
+    font-weight: 300;
+    font-size: 1.5rem;
+}
+
+.link-descarga-brochure {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+}
+.link-descarga-brochure input{
+    width: 15vw;
+}
+.link-descarga-brochure a {
+    text-decoration: none;
+}
+.link-descarga-brochure  div {
+    width: 130px;
+    height: 40px;
+    text-align: center;
+    padding: 10px 0;
+    color: var(--white-color);
+    background-color: var(--primary-color);
+    font-size: 1.2rem;
+    border-radius: 0 20px 0 0;
+    border-bottom: var(--gray-light-color) solid 4px;
+}
+.btn.active, .btn:hover {
+    transform: scale(0.9,0.9);
+}
+
+
+@media (min-width: 600px) {
+    .main--section-two {
+        padding-bottom: 40px;
+    }
+
+    .main--section-two h2 {
+        padding-top: 40px;
+        font-size: 3rem
+    }
+    .main--section-two .text-superior {
+        font-size: 1.8rem;
+        padding: 15px 40px 15px 40px;
+    }
+
+    .container-icons {
+        padding: 15px 90px;
+    }
+    .container-icons .icon-servicio {
+        width: 20vw;
+        padding: 15px 0;
+    }
+    .container-icons a img {
+        width: 12vw;
+        margin-bottom: 15px;
+    }
+
+    
+    .main--section-two .text-inferior{
+        padding: 10px 20px 20px 20px;
+        font-size: 1.7rem;
+    }
+    
+    .link-descarga-brochure input {
+        padding: 0 6px;
+    }
+}
+@media (min-width: 800px) {
+    .main--section-two {
+        padding-bottom: 50px;
+    }
+
+    .main--section-two h2 {
+        padding-top: 50px;
+        font-size: 3.5rem
+    }
+    .main--section-two .text-superior {
+        font-size: 1.8rem;
+        padding: 30px 100px 20px 100px;
+    }
+    .container-icons {
+        padding: 15px 130px;
+    }
+    .container-icons .icon-servicio {
+        width: 20vw;
+        padding: 25px 0;
+    }
+    .container-icons a img {
+        width: 10vw;
+        margin-bottom: 15px;
+    }
+
+    .icon-servicio p {
+        font-size: 1.3rem;
+    }
+    .main--section-two .text-inferior{
+        
+        font-size: 2rem;
+        padding: 10px 20px 30px 20px;
+    }
+    .link-descarga-brochure div {
+        width: 170px;
+        height: 45px;
+        font-size: 1.5rem;
+    }
+    .link-descarga-brochure input{
+        width: 15vw;
+    }
+    
+}
+@media (min-width: 1024px) {
+    .main--section-two {
+        padding-bottom: 60px;
+    }
+    .main--section-two h2 {
+        padding-top: 60px;
+        font-size: 3.8rem;
+    }
+    .main--section-two .text-superior {
+        font-size: 2.2rem;
+        padding: 30px 130px 40px 130px;
+    }
+    .container-icons {
+        padding: 15px 180px;
+    }
+    .container-icons .icon-servicio {
+        width: 20vw;
+        padding: 25px 0;
+    }
+    .container-icons a img {
+        width: 10vw;
+        margin-bottom: 15px;
+    }
+
+    .container-icons  p {
+        font-size: 1.6rem;
+    }
+    .main--section-two .text-inferior{
+        padding: 60px 20px 30px 20px;
+        font-size: 2.6rem;
+    }
+    .link-descarga-brochure div {
+        width: 190px;
+        height: 50px;
+        font-size: 1.8rem;
+    }
+    
+}
+@media (min-width: 1280px) {
+    .main--section-two h2 {
+        padding-top: 70px;
+        font-size: 5rem
+    }
+    .main--section-two .text-superior {
+        font-size: 2.5rem;
+        padding: 35px 180px 45px 180px;
+    }
+    .container-icons {
+        padding: 0 150px;
+    }
+    .container-icons .icon-servicio {
+        width: 25vw;
+        padding: 30px 0;
+    }
+    .container-icons a img {
+        width: 8vw;
+        margin-bottom: 15px;
+    }
+    
+    .container-icons  p {
+        font-size: 2rem;
+    }
+    .main--section-two .text-inferior{
+        padding: 80px 20px 50px 20px;
+        font-size: 3rem;
+    }
+    .link-descarga-brochure div {
+        width: 210px;
+        height: 60px;
+        font-size: 2rem;
+    }
+    .link-descarga-brochure input{
+        width: 10vw;
+        
+    }
+}

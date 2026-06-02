@@ -1,0 +1,113 @@
+
+#datacenter {
+    width: 11vw;
+}
+#router {
+    width: 13vw;
+}
+#seguridad {
+    width: 13vw;
+}
+#cableado {
+    width: 7vw;
+}
+.container-servicios {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: flex-start;
+    padding: 20px 0;
+}
+.servicio {
+    padding-bottom: 0;
+}
+
+@media (min-width: 600px) {
+    
+    #datacenter {
+        width: 9vw;
+    }
+    #router {
+        width: 10vw;
+    }
+    #seguridad {
+        width: 10vw;
+    }
+    #cableado {
+        width: 5vw;
+    }
+    .container-servicios {
+        padding: 25px 0;
+    }
+    .subtitulo {
+        padding: 20px 0 20px 0;
+    }
+}
+@media (min-width: 800px) {
+    #datacenter {
+        width: 7vw;
+    }
+    #router {
+        width:8vw;
+    }
+    #seguridad {
+        width: 8vw;
+    }
+    #cableado {
+        width: 4vw;
+    }
+    .container-servicios {
+        padding: 35px 0;
+    }
+}
+@media (min-width: 1024px) {
+    #datacenter {
+        width: 7vw;
+    }
+    #router {
+        width: 8vw;
+    }
+    #seguridad {
+        width: 8vw;
+    }
+    #cableado {
+        width: 4vw;
+    }
+    .container-servicios {
+        padding: 30px 0;
+    }
+}
+@media (min-width: 1280px) {
+    .icon-servicios {
+        width: 8vw;
+        height: 8vw;
+        box-shadow: rgba(0, 0, 0, 0.15) -0.2vw 0.3vw 0 0.3vw;
+        padding: 10px;
+    }
+    .icon-servicios img {
+        width: 6vw;
+    }
+    .servicio p {
+        font-size: 1.2vw;
+        padding-top: 20px;
+    }
+    #datacenter {
+        width: 5vw;
+    }
+    #router {
+        width: 6vw;
+    }
+    #seguridad {
+        width: 5.5vw;
+    }
+    #cableado {
+        width: 2.8vw;
+    }
+    .container-servicios {
+        padding: 35px 0;
+    }
+    .dc_section_two{
+        padding: 3vw 6vw;
+    }
+}

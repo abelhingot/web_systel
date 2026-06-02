@@ -1,0 +1,70 @@
+.contact_section_one {
+    width: 100%;
+    height: auto;
+    background-color: var(--blue-color);
+    background-image: url(../Image/call_center.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    flex-wrap: nowrap;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+    background-position: center;
+    object-fit: cover;
+    
+}
+.container_nav {
+    margin: 8% 0 8% 0;
+}
+
+.container_nav h3 {
+    text-align: center;
+    color: var(--radial-one-color);
+    font-size: 1.6rem;
+    padding: 30px 0 10px 0;
+}
+
+
+@media (min-width: 600px) {
+    .contact_section_one {
+        justify-content: flex-end;
+        padding: 0 30px 0 0;
+    }
+    .container_nav h3 {
+        width: 200px;
+    }
+}
+
+@media (min-width: 800px) {
+    .container_nav {
+        margin: 3% 0 3% 0;
+    }
+    .contact_section_one {
+        padding: 0 60px 0 0;
+    }
+    
+} 
+@media (min-width: 1024px) {
+    .contact_section_one {
+        padding: 0 60px 0 0;
+    }
+    .container_nav h3 {
+        width: 250px;
+        font-size: 2rem;
+    }
+}
+@media (min-width: 1280px) {
+    .contact_section_one {
+        padding: 0 130px 0 0;
+    }
+    .container_nav {
+        margin: 2.5% 0 3% 0;
+    }
+    .container_nav h3 {
+        width: 270px;
+        font-size: 2.2rem;
+        padding: 45px 0 20px 0;
+    }
+}

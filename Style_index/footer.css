@@ -1,0 +1,262 @@
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+footer {
+    margin-top: auto;
+    width: 100%;
+    height: auto;
+    background-color: var(--black-color);
+    display: flex;
+    flex-wrap: nowrap;
+    padding: 15px 5px;
+    justify-content: center;
+}
+
+.footer--partition-one {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    
+    width: 30vw;
+    
+}
+
+.footer--partition-one img {
+    width: 23vw;
+    margin-bottom: 15px;
+    
+}
+.icons-redes-social {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: nowrap;
+    width: 25vw;
+}
+.icon  {
+    width: 5vw;
+    padding: 0 2px;
+}
+.icon:hover, .icon:active {
+    transform: scale(1.2,1.2);
+}
+footer p {
+    color: var(--white-color);
+    font-size: 3vw;
+}
+
+footer a {
+    text-decoration: none;
+    color: var(--white-color);
+    font-size: 2.2vw;
+}
+
+footer hr {
+    background-color: var(--primary-color);
+    border: none;
+    width: 20vw;
+    height: 3px;
+    margin: 10px 0 10px 0;
+}
+.icons-contact {
+    display: flex;
+    flex-direction: column ;
+    
+    
+}
+.icons-contact input {
+    width: 2.8vw;
+    margin: 0 8px 0 0;
+    
+}
+.footer--partition-two {
+    width: 32vw;
+    padding-left: 10px;
+    
+}
+.icons-contact li {
+    display: flex;
+    align-items: flex-start;
+    padding: 5px 0 5px 0;
+}
+.footer--partition-three {
+    width: 30vw;
+    padding-left: 10px;
+    
+}
+
+.footer--partition-three li
+{
+    margin: 10px 0 10px 0;
+}
+footer a:hover, footer a:active {
+    color: var(--primary-color);
+}
+@media (min-width: 600px) {
+    footer p {
+        font-size: 2.8vw;
+    }
+    
+    footer a {
+        font-size: 1.8vw;
+    }
+    footer hr {
+        width: 20vw;
+        height: 3px;
+        
+    }
+    footer {
+        padding: 30px 10px;
+        
+    }
+
+    .footer--partition-one img {
+        
+        margin-bottom: 25px;
+        
+    }
+    .footer--partition-two {
+        padding-left: 25px;
+    }
+    .footer--partition-three {
+        padding-left: 25px;
+    }
+    .icon  {
+        width: 5vw;
+        padding: 0 3px;
+    }
+}
+
+@media (min-width: 800px) {
+    footer p {
+        font-size: 2.5vw;
+    }
+    
+    footer a {
+        font-size: 1.5vw;
+    }
+    footer hr {
+        
+        width: 20vw;
+        height: 3px;
+        margin: 10px 0 25px 0;
+    }
+    footer {
+        padding: 30px 30px;
+        justify-content: space-between;
+    }
+
+    .footer--partition-one img {
+        width: 18vw;
+        margin-bottom: 25px;
+        
+    }
+
+    .icons-contact input {
+        margin: 0 10px 0 0;
+    }
+
+    
+    .footer--partition-two {
+        padding-left: 45px;
+    }
+    .footer--partition-three {
+        padding-left: 45px;
+    }
+    .icon  {
+        width: 5vw;
+        padding: 0 4px;
+    }
+}
+
+@media (min-width: 1024px) {
+    footer p {
+        font-size: 2.2vw;
+    }
+    
+    footer a {
+        font-size: 1.5vw;
+    }
+    footer hr {
+        
+        width: 150px;
+        height: 3px;
+        margin: 10px 0 25px 0;
+    }
+    
+
+    footer {
+        padding: 40px 40px;
+        justify-content: space-around;
+    }
+    .footer--partition-one img {
+        width: 18vw;
+        margin-bottom: 25px;
+        
+    }
+
+    .icons-contact input {
+        margin: 0 10px 0 0;
+        width: 2vw;
+    }
+    
+
+    .footer--partition-two {
+        padding-left: 45px;
+    }
+    .footer--partition-three {
+        padding-left: 45px;
+    }
+    .icon  {
+        width: 3.7vw;
+        padding: 0 3px;
+    }
+}
+@media (min-width: 1280px) {
+    footer p {
+        font-size: 1.8vw;
+    }
+    
+    footer a {
+        font-size: 1.2vw;
+    }
+    footer hr {
+        
+        width: 15vw;
+        height: 3px;
+        margin: 10px 0 30px 0;
+    }
+    
+    footer {
+        padding: 50px 40px;
+        justify-content: space-around;
+    }
+    .footer--partition-one img {
+        width: 15vw;
+        margin-bottom: 35px;
+        
+    }
+    .footer--partition-one  {
+        padding-left: 80px;
+        
+    }
+
+    .icons-contact input {
+        margin: 0 10px 0 0;
+        width: 1.8vw;
+    }
+    .footer--partition-two {
+        padding-left: 120px;
+    }
+    .footer--partition-three {
+        padding-left: 80px;
+    }
+    .icon  {
+        width: 3vw;
+        padding: 0 4px;
+    }
+}
